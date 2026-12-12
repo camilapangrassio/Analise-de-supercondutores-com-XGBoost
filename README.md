@@ -1,38 +1,20 @@
- <h1 align="center"> Notebook didático sobre o XGBoost com uma analise preditiva de um dataset sobre supercondutores </h1>
+<p align="center">
+ <img width="800" alt="logo_inicial" src="https://github.com/user-attachments/assets/f6c8defd-5fbe-4658-ae02-861deae3286a" />
+</p>
+
+<h1 align="center"> Notebook didático sobre o XGBoost com uma analise preditiva de um dataset sobre supercondutores </h1>
 
 ## Sobre o projeto 
 Neste repositório, temos um notebook que explica o que é o algoritmo XGBoost e suas funcionalidades. Além disso, temos o uso desta biblioteca na criação de modelos para prever a temperatura crítica de diversos materiais. Os resultados também foram estudados por meio de gráficos. Por fim, foi possível observar nesse projeto a comparação dos resultados com outro algoritmo (a floresta aleatória)
 
 ## Instalação 
 
-Pré-requisito: [Conda](https://docs.conda.io/en/latest/) instalado. Para executar o projeto:
+1. Baixe o repositório pelo botão verde **Code**, opção **Download ZIP**, e extraia a pasta.
+2. Instale as bibliotecas usadas, com o comando abaixo no terminal:
 
-1. Clone o repositório e acesse a pasta:
-
-```bash
-git clone https://github.com/camilapangrassio/Analise-de-supercondutores-com-XGBoost
-cd [NOME DA PASTA DO REPOSITÓRIO]
 ```
-
-2. Crie o ambiente virtual a partir do `environment.yml`:
-
-```bash
-conda env create -f environment.yml
+   pip install xgboost scikit-learn numpy pandas seaborn matplotlib
 ```
-
-3. Ative o ambiente:
-
-```bash
-conda activate [NOME DO AMBIENTE]
-```
-
-4. Inicie o Jupyter Lab:
-
-```bash
-jupyter lab
-```
-
-5. Abra o arquivo Criatura 1.ipynb. Caso as células não estejam executadas, clique em `Restart Kernel and Run All Cells`.
 
 ## Principais Resultados 
 
